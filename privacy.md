@@ -3,13 +3,13 @@ title: Privacy Policy
 slug: privacy
 product: Reqas
 company: OudyWorks OÜ
-lastUpdated: "2026-12-21"
+lastUpdated: "2026-12-26"
 description: How Reqas (operated by OudyWorks OÜ) collects, processes, and protects personal data across connected messaging and commerce channels.
 ---
 
 # Reqas Privacy Policy
 
-**Last Updated:** December 21, 2026
+**Last Updated:** December 26, 2026
 
 **Reqas** ([https://reqas.io](https://reqas.io), [https://app.reqas.io](https://app.reqas.io)) is a unified customer communication and commerce support platform owned and operated by **OudyWorks OÜ** ("**OudyWorks**", "**we**", "**us**", or "**our**").
 
@@ -32,7 +32,7 @@ When you register or request early access to Reqas, we collect your name, email 
 When a workspace administrator connects third-party platforms to Reqas, we process data authorized via OAuth or API credentials, including:
 
 - **Messaging & Social Platforms:** Facebook, Instagram, WhatsApp, Threads, TikTok, LinkedIn, Google Business, Telegram, Zalo, Twitter / X, SMS, and Phone.
-- **Commerce & Marketplaces:** Shopify, WooCommerce, Tokopedia (TikTok Shop), Lazada, Shopee, BigCommerce, AliExpress, and YouCan.
+- **Commerce & Marketplaces:** Shopify, WooCommerce, PrestaShop, Magento, Tokopedia (TikTok Shop), Lazada, Shopee, BigCommerce, AliExpress, YouCan, Lightfunnels, and Storeep.
 
 This data may include messages, public comments, mentions, reviews, attachments, customer profile identifiers (names, handles, avatars, phone numbers), order summaries, draft orders, and support tickets.
 
@@ -64,7 +64,15 @@ We **do not sell** personal data or third-party platform user data, and we do no
 
 ## 5. Third-Party Platform Compliance
 
-Reqas adheres to applicable developer and platform policies for connected providers, including Meta (Facebook, Instagram, WhatsApp, Threads), Google Business Profile, TikTok, Shopify, and other supported platforms. Data retrieved from these APIs is used strictly to provide the inbox, moderation, support, and commerce features requested by the workspace owner.
+Reqas adheres to applicable developer and platform policies for connected providers, including Meta (Facebook, Instagram, WhatsApp, Threads), Google Business Profile, TikTok, Shopify, Storeep, and other supported platforms. Data retrieved from these APIs is used strictly to provide the inbox, moderation, support, and commerce features requested by the workspace owner.
+
+### 5.1 Storeep Integration Data, Retention & Erasure
+
+- **Data received from Storeep:** Store profile metadata (`store:read`: store ID, name, storefront URL, time zone, markets/currency, and custom order statuses), on-demand product catalog details (`products:read`), customer records (`customers:read`: customer ID, name, email, phone/WhatsApp, order count, and lifetime value), order records and status/note updates (`orders:read`, `orders:write`: order ID/number, status, payment status, totals, items, shipping address, order notes, and UTM/recovery metadata), as well as signed webhook events (`order-created`, `order-updated`, `checkout-abandoned`, `app-uninstalled`, `customer-redact`) and dashboard UI Extension requests.
+- **How long we keep it:** Encrypted Storeep OAuth tokens (stored in Google Cloud Secret Manager) and synced Storeep store metadata, orders, Storeep customer identities, and Storeep-sourced contacts are retained **only while the Storeep store remains connected to the merchant's Reqas workspace** (or until an earlier erasure request or workspace deletion). Live product catalog lookups and un-synced order queries are fetched on demand and are not retained after disconnection. Short-lived webhook deduplication keys and operational security logs expire automatically within **30 days**.
+- **What we delete on uninstall, disconnect, or erasure request:**
+  - **On app uninstall (`app-uninstalled` webhook) or workspace disconnect:** Reqas immediately deletes the store's OAuth access and refresh tokens from Secret Manager, deletes the Storeep integration record and store claim, deletes all synced Storeep orders and Storeep customer identities belonging to that store, clears Storeep conversation-to-customer links, and deletes any customer `Contacts` record that has no remaining identity or conversation on another connected channel.
+  - **On customer erasure (`customer-redact` webhook) or privacy request ([privacy@oudy.works](mailto:privacy@oudy.works)):** Reqas immediately deletes the customer's synced Storeep orders, deletes their Storeep identity record, and deletes their `Contacts` record if no other connected channel identity or conversation remains.
 
 ## 6. Sub-Processors & Infrastructure
 
