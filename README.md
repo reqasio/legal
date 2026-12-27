@@ -24,5 +24,6 @@ These Reqas policies supplement the company-wide policies maintained by OudyWork
 
 ## Contact
 
-- **General & Early Access:** [business@oudy.works](mailto:business@oudy.works)
+- **Reqas Inquiries & Early Access:** [reqas@oudy.works](mailto:reqas@oudy.works)
 - **Privacy & Data Deletion:** [privacy@oudy.works](mailto:privacy@oudy.works)
+- **Company Inquiries (OudyWorks OÜ):** [business@oudy.works](mailto:business@oudy.works)

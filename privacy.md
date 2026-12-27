@@ -22,7 +22,8 @@ Registry Code: `14849503` (Estonian Commercial Register)
 Lasnamäe linnaosa, Sepapaja tn 6
 Tallinn, Harju 15551, Estonia
 Privacy Contact: [privacy@oudy.works](mailto:privacy@oudy.works)
-General Inquiries: [business@oudy.works](mailto:business@oudy.works)
+Reqas Inquiries: [reqas@oudy.works](mailto:reqas@oudy.works)
+General Company Inquiries: [business@oudy.works](mailto:business@oudy.works)
 
 ## 2. Information Reqas Processes
 

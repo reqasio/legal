@@ -90,4 +90,4 @@ These Terms are governed by the laws of the **Republic of Estonia**. Business di
 
 ## 15. Contact
 
-Questions about these Terms may be sent to [business@oudy.works](mailto:business@oudy.works).
+Questions about Reqas or these Terms may be sent to [reqas@oudy.works](mailto:reqas@oudy.works) (or [business@oudy.works](mailto:business@oudy.works) for general OudyWorks OÜ inquiries).
