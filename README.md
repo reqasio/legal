@@ -2,7 +2,7 @@
 
 This repository is the single source of truth for **Reqas** (`https://reqas.io`, `https://app.reqas.io`) legal and privacy documents, imported directly by the Reqas website and other applications in the monorepo.
 
-**Reqas** is owned and operated by **OudyWorks OÜ** (Lasnamäe linnaosa, Sepapaja tn 6, Tallinn, Harju 15551, Estonia).
+**Reqas** is owned and operated by **OudyWorks OÜ** (Registry Code `14849503`, Estonian Commercial Register; Lasnamäe linnaosa, Sepapaja tn 6, Tallinn, Harju 15551, Estonia).
 
 ## Product-Specific Documents
 
@@ -20,6 +20,7 @@ These Reqas policies supplement the company-wide policies maintained by OudyWork
 - [OudyWorks Terms of Service](https://github.com/OudyWorks/legal/blob/main/terms-of-service.md)
 - [OudyWorks Cookie Policy](https://github.com/OudyWorks/legal/blob/main/cookie-policy.md)
 - [OudyWorks Data Deletion Policy](https://github.com/OudyWorks/legal/blob/main/data-deletion.md)
+- [OudyWorks Data Processing Agreement (DPA)](https://github.com/OudyWorks/legal/blob/main/dpa.md)
 
 ## Contact
 
